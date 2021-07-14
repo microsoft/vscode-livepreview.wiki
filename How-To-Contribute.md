@@ -1,5 +1,5 @@
-# Contributing to Visual Studio Code Live Preview Extension
-There are many ways to contribute to the Visual Studio Code Hex Editor project: logging bugs, submitting pull requests, reporting issues, and creating suggestions.
+# Contributing to the Live Preview Extension
+There are many ways to contribute to the Visual Studio Code Live Preview project: logging bugs, submitting pull requests, reporting issues, and creating suggestions.
 
 After cloning and building the repo, check out the [issues list](https://github.com/microsoft/vscode-livepreview/issues?q=is%3Aissue+is%3Aopen+).
 
