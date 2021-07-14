@@ -6,7 +6,7 @@ After cloning and building the repo, check out the [issues list](https://github.
 
 ### Getting the sources
 
-First, fork the VS Code Live Preview repository so that you can make a pull request. Then, clone your fork locally:
+First, fork the Live Preview repository so that you can make a pull request. Then, clone your fork locally:
 
 ```
 git clone https://github.com/<<<your-github-account>>>/vscode-livepreview.git
@@ -48,12 +48,12 @@ To lint the source as you make changes you can install the [eslint extension](ht
 Even if you have push rights on the Microsoft/vscode-livepreview repository, you should create a personal fork and create feature branches there when you need them. This keeps the main repository clean and your personal workflow cruft out of sight.
 
 ## Pull Requests
-Before we can accept a pull request from you, you'll need to sign a Contributor License Agreement (CLA). It is an automated process and you only need to do it once.
+Before we can accept a pull request from you, you'll need to sign a [Contributor License Agreement (CLA)](https://cla.opensource.microsoft.com/microsoft/vscode-livepreview). It is an automated process and you only need to do it once.
 
 To enable us to quickly review and accept your pull requests, always create one pull request per issue and [link the issue in the pull request](https://github.com/blog/957-introducing-issue-mentions). Never merge multiple requests in one unless they have the same root cause. Be sure to keep code changes as small as possible. Avoid pure formatting changes to code that has not been modified otherwise. Pull requests should contain tests whenever possible.
 
 ## Suggestions
-We're also interested in your feedback for the future of the hex editor. You can submit a suggestion or feature request through the issue tracker. To make this process more effective, we're asking that these include more information to help define them more clearly.
+We're also interested in your feedback for the future of Live Preview. You can submit a suggestion or feature request through the issue tracker. To make this process more effective, we're asking that these include more information to help define them more clearly.
 
 ## Discussion Etiquette
 
